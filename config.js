@@ -3,6 +3,8 @@
 window.PUBLISHED_CONFIG = {
   publishedKeys: {
     1: "D01-JUUV",
-    2: "D02-XYVE"
+    2: "D02-XYVE",
+    3: "D03-ANTU",
+    4: "D04-LQHC"
   }
 };
