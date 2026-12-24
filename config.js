@@ -5,6 +5,7 @@ window.PUBLISHED_CONFIG = {
     1: "D01-JUUV",
     2: "D02-XYVE",
     3: "D03-ANTU",
-    4: "D04-LQHC"
+    4: "D04-LQHC",
+    5: "D05-6NLQ"
   }
 };
